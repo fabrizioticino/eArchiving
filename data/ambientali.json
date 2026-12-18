@@ -681,7 +681,7 @@
         "h": "Scadenze e regime transitorio",
         "p": [
           "L'introduzione del RENTRI è avvenuta in modo graduale, con lo scaglionamento delle iscrizioni già descritto e con un periodo transitorio in cui convivono, per alcune categorie, le modalità cartacee e quelle digitali. Questo approccio progressivo mira a consentire un adeguamento ordinato, evitando le difficoltà che avevano segnato i precedenti tentativi di digitalizzazione.",
-          "A regime, il registro cronologico e il formulario vanno tenuti in formato digitale secondo gli standard tecnici, con vidimazione digitale e alimentazione del sistema nazionale. Le tempistiche e le modalità operative di dettaglio sono precisate dai provvedimenti attuativi e dagli standard tecnici del RENTRI, in continua definizione.",
+          "A regime, il registro cronologico e il formulario vanno tenuti in formato digitale secondo gli standard tecnici, con vidimazione digitale e alimentazione del sistema nazionale. Per il formulario la fase transitoria si è chiusa nel 2026: l'xFIR è disponibile dal 13 febbraio 2026, il decreto Milleproroghe (legge n. 26/2026) ha ammesso il cartaceo fino al 15 settembre 2026 e dal 16 settembre 2026 il FIR è esclusivamente digitale per tutti gli iscritti al RENTRI, con sanzioni applicabili. Le modalità operative di dettaglio restano precisate dai provvedimenti attuativi e dagli standard tecnici del RENTRI.",
           "Per gli operatori, la fase transitoria è il tempo dell'adeguamento dei sistemi e dei processi: iscrizione, integrazione dei gestionali, formazione del personale, predisposizione della conservazione. Arrivare preparati alle decorrenze evita irregolarità e sanzioni."
         ]
       },
@@ -729,7 +729,7 @@
         "h": "Conservazione a norma e tempistiche",
         "p": [
           "Registro cronologico e formulari xFIR digitali vanno conservati a norma secondo le Linee guida AgID, con formati idonei, metadati, firma e marca temporale, in un sistema che ne garantisca integrità, autenticità, leggibilità e reperibilità nel tempo. Trattandosi di documenti informatici, la conservazione non è un accessorio ma la condizione perché la tracciabilità resti dimostrabile a distanza di anni.",
-          "Quanto ai tempi, la conservazione dei documenti RENTRI rispetta le stesse tempistiche della conservazione dei documenti contabili: essendo documenti rilevanti anche a fini fiscali e amministrativi e integrati nel sistema documentale d'impresa, sono conservati fino alla definizione degli accertamenti e comunque per il termine ordinario decennale (art. 2220 c.c.), che assorbe i più brevi termini minimi della normativa ambientale.",
+          "Quanto ai tempi, il Testo Unico Ambientale fissa un minimo di tre anni (dall'ultima registrazione per il registro, art. 190; per i formulari, art. 193, comma 4). Nella prassi, la conservazione dei documenti RENTRI rispetta le stesse tempistiche della conservazione dei documenti contabili: essendo documenti rilevanti anche a fini fiscali e amministrativi e integrati nel sistema documentale d'impresa, sono conservati fino alla definizione degli accertamenti e comunque per il termine ordinario decennale (art. 2220 c.c.), che assorbe i più brevi termini minimi della normativa ambientale.",
           "La conservazione va organizzata per classi documentali coerenti — registro cronologico, formulari xFIR, ricevute e vidimazioni — con metadati che ne consentano la ricerca per rifiuto, periodo e trasporto. Un esempio concreto è fornito dal registro cronologico in XML e dal file xFIR allegati a questa scheda."
         ]
       },
@@ -827,9 +827,9 @@
       {
         "h": "Scadenze e digitalizzazione",
         "p": [
-          "L'obbligo di emissione del formulario per il trasporto dei rifiuti è a regime. La digitalizzazione del formulario tramite il tracciato xFIR segue lo scaglionamento del RENTRI, con l'introduzione graduale del formato digitale a seconda della categoria di soggetto — dal 15 dicembre 2024, dal 15 giugno 2025 e dal 15 dicembre 2025 — e con un periodo transitorio in cui, per alcune categorie, possono convivere modalità cartacee e digitali.",
-          "Gli operatori devono adeguare per tempo i propri sistemi alla produzione del formulario in formato xFIR e all'interazione con i servizi di vidimazione digitale del RENTRI. L'adeguamento richiede l'aggiornamento dei gestionali e il coordinamento con i fornitori software, oltre alla formazione del personale.",
-          "Le tempistiche e le modalità operative di dettaglio sono precisate dai provvedimenti attuativi e dagli standard tecnici del RENTRI, in continua definizione, e vanno verificate sulle fonti aggiornate. L'impianto resta però stabile: il formulario accompagna il trasporto, in forma digitale e vidimata."
+          "L'obbligo di emissione del formulario per il trasporto dei rifiuti è a regime. Il formulario digitale (xFIR) è disponibile per gli iscritti al RENTRI dal 13 febbraio 2026; il decreto Milleproroghe 2026 (legge di conversione n. 26/2026) ha però consentito l'uso del formulario cartaceo fino al 15 settembre 2026 e ha fatto decorrere da quella data anche il regime sanzionatorio.",
+          "Dal 16 settembre 2026 il FIR si emette e si gestisce esclusivamente in formato digitale per tutti i soggetti iscritti al RENTRI: la versione cartacea non è più ammessa per questi operatori. Le modalità operative di sicurezza introdotte dal decreto direttoriale n. 25 del 5 febbraio 2026 per i casi di indisponibilità dei servizi RENTRI, in vigore dal 13 febbraio, sono cessate il 14 aprile 2026; per le indisponibilità occorre seguire le procedure indicate sul portale RENTRI.",
+          "Gli operatori devono quindi avere già adeguato i propri sistemi alla produzione del formulario in formato xFIR, alla firma delle diverse fasi (anche tramite l'app RENTRI FIR Digitale, che dal 5 agosto 2026 richiede Android 10 o iOS 16 o versioni successive) e all'interazione con i servizi di vidimazione digitale. L'adeguamento richiede l'aggiornamento dei gestionali e il coordinamento con trasportatori e destinatari, che devono operare sullo stesso documento digitale."
         ]
       },
       {
@@ -899,16 +899,19 @@
       {
         "h": "Conservazione a norma",
         "p": [
-          "Le copie del formulario, o gli xFIR digitali, vanno conservate per i termini previsti dal Testo Unico Ambientale, allineati — nella prassi della conservazione a norma — alle stesse tempistiche dei documenti contabili, ossia fino alla definizione degli accertamenti e comunque per il termine ordinario decennale (art. 2220 c.c.), così da garantirne la disponibilità in sede di controllo. Trattandosi di documenti informatici, si applicano le regole delle Linee guida AgID quanto a formati, metadati, firma e marca temporale.",
-          "La conservazione dei formulari va coordinata con quella del registro cronologico, con metadati che consentano di collegare ciascun formulario al relativo movimento di scarico e al rifiuto trasportato. È questa organizzazione a rendere possibile l'esibizione selettiva e coerente in sede di controllo, dimostrando la tracciabilità completa dal produttore al destinatario.",
-          "In definitiva, il FIR è il documento che chiude il cerchio della tracciabilità del trasporto, e la sua conservazione a norma è la condizione perché quella tracciabilità resti dimostrabile nel tempo. A questa scheda sono allegati un esempio di formulario in rappresentazione leggibile e un esempio nel formato xFIR, con dati fittizi, che illustrano struttura e contenuto del documento."
+          "L'art. 193, comma 4, del D.Lgs. 152/2006 prevede la conservazione dei formulari per tre anni; con il RENTRI, oggetto della conservazione è il FIR digitale, cioè il file .xFIR completo di tutte le firme elettroniche apposte nelle diverse fasi (emissione, trasporto, accettazione). La stampa dell'xFIR, usata come copia di cortesia durante il trasporto, non è il documento da conservare e non sostituisce il file digitale.",
+          "Trasmissione e conservazione sono attività distinte: il portale RENTRI riceve i dati del formulario ma non svolge la conservazione a norma. Ciascun operatore (produttore, trasportatore, destinatario, intermediario) deve avviare in conservazione i propri xFIR secondo le Linee guida AgID sulla formazione, gestione e conservazione dei documenti informatici, direttamente o tramite un conservatore. Conviene scaricare e versare l'xFIR completo appena il ciclo si chiude, senza attendere la scadenza dei termini.",
+          "Il contenitore xFIR (ASiC-E) va conservato integralmente, senza estrarne i singoli file, così da preservare firme, validazioni temporali e valore probatorio. Nel sistema di conservazione è utile definire una classe documentale dedicata, con metadati che colleghino il formulario al numero FIR, ai codici EER, ai soggetti coinvolti, alle date di partenza e accettazione e alle corrispondenti registrazioni nel registro di carico e scarico, anch'esso da conservare per tre anni dall'ultima registrazione.",
+          "Il termine triennale è un minimo: quando il formulario documenta operazioni rilevanti anche ai fini fiscali, contrattuali o in caso di contenzioso e controlli, è prudente allinearne la conservazione ai termini più lunghi applicabili. In definitiva, il FIR è il documento che chiude il cerchio della tracciabilità del trasporto, e la sua conservazione a norma è la condizione perché quella tracciabilità resti dimostrabile nel tempo. A questa scheda sono allegati un esempio di formulario e il relativo file xFIR."
         ]
       }
     ],
     "fonti_norm": [
       "D.Lgs. 152/2006 (TUA), art. 193 — Formulario di Identificazione del Rifiuto (FIR)",
       "D.M. 4 aprile 2023, n. 59 — Regolamento RENTRI e standard tecnici (tracciato xFIR)",
-      "D.Lgs. 152/2006, art. 258 — sanzioni per trasporto senza formulario o con dati incompleti/inesatti"
+      "D.Lgs. 152/2006, art. 258 — sanzioni per trasporto senza formulario o con dati incompleti/inesatti",
+      "Legge n. 26/2026 (conversione del decreto Milleproroghe 2026): FIR cartaceo ammesso fino al 15 settembre 2026, FIR digitale esclusivo dal 16 settembre 2026",
+      "Decreto direttoriale n. 25 del 5 febbraio 2026: modalità operative di sicurezza RENTRI (13 febbraio - 14 aprile 2026)"
     ],
     "fonti_ids": ["tua-152-2006-rifiuti", "dm-59-2023-rentri", "standard-tecnici-rentri-xfir"]
   }
